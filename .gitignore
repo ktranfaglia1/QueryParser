@@ -1,1 +1,6 @@
 car_inventory.txt
+*.o
+SerialDataBase
+dataGen
+dataGenOMP
+dataGenMPI
