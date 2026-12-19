@@ -83,3 +83,7 @@ mpicc -o dataGenMPI dataGenMPI.c && mpirun -np 4 ./dataGenMPI
 | [Dustin O'Brien](https://github.com/Omniladder) | Main program and operation dispatch; memory management; build and linking; second MPI version |
 | [Olivia Brague](https://github.com/obrague2002) | Testing and time-complexity analysis; hashmap and stack structures |
 | [Nicholas Gammel](https://github.com/snowcov) | Structures and loading for the database file; print and free routines |
+
+## License
+
+[MIT](LICENSE)
